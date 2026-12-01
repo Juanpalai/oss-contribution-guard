@@ -46,8 +46,9 @@ Rules:
 - The user may choose a custom mark, a different placement, or no mark at all.
 - If the target project requires a specific mark, label, trailer or disclosure format,
   the project's rule wins and is mandatory. Follow its exact wording.
-- Disclose once per thread. Do not repeat the mark in every reply; it becomes noise and
-  reads as performance rather than honesty.
+- One mark per post: at the start of each comment or issue, at the end of the
+  PR body. Never repeat it more than once in the same post, and never place it
+  in code, commit messages or file contents.
 - If the project forbids agent contributions, the mark is irrelevant — see
   `abstention-rules.md`. Do not contribute and hide it.
 
