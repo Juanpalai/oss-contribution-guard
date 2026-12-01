@@ -89,10 +89,11 @@ Pick the path for your agent. The folder name must match the frontmatter `name`:
 
 **Any of the three**
 
-Once published:
+Install straight from GitHub with the open [skills CLI](https://skills.sh) —
+this also lists the skill on the skills.sh leaderboard automatically:
 
 ```
-npx skills add <owner>/<repo> -a <agent>
+npx skills add Juanpalai/oss-contribution-guard -a <agent>
 ```
 
 Or simply copy this folder into one of the paths above.
