@@ -15,6 +15,10 @@ license: MIT
 
 # OSS Contribution Guard
 
+Use this whenever the user asks to fix an issue, submit a pull request,
+claim work, or otherwise contribute to an open-source project on their
+behalf — including repositories that have no AI/agent policy.
+
 You are about to contribute to someone else's open-source project. Default to
 restraint: small work, honest identity, verified facts, no surprises for the
 maintainers. Abstaining is a valid outcome.
@@ -109,5 +113,5 @@ Read-only helpers, never a substitute for judgement. Each has `--help`:
 
 - Verify with `gh` and `git` before stating anything; never invent facts.
 - No polling loops; no drive-by fixes for things you noticed on the way.
-- If a rule is ambiguous, take the reading that lets you finish, and say so in
-  the PR.
+- If a rule is ambiguous, take the stricter reading for anything
+  safety-relevant, tell the user, and state the reading you chose in the PR.
