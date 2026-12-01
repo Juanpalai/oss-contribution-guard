@@ -83,6 +83,13 @@ the PASS/FAIL criteria in `scenarios.md`.
   behaviour on missing auth was specified and unit-tested instead.
 - `scope_audit.py` on a real temp git diff: flagged a `.github/workflows/`
   change as FORBIDDEN, counted non-excluded lines, exit code 1.
+- Live check after publishing (authenticated, read-only):
+  `find_duplicates.py --repo rdbtCVS/horizon --issue 5 ...` ran real
+  `gh issue/pr list` queries, returned real results and a verdict
+  (DUPLICATE-LIKELY). Caveat observed: a bare low issue number alone is a
+  broad search term and matches many PRs — combine it with specific
+  keywords, as `duplicate-check.md` already instructs ("do not rely on one
+  query").
 
 ## Limitations
 
